@@ -1,5 +1,8 @@
 # Sette Mari — Registro delle modifiche
 
+## v161 — 0.11.16 «Capitano 3D (prova)»
+- Il Capitano si disegna con un modello 3D (Hunyuan3D, scheletro Mixamo, render Blender): camminata a 8 fotogrammi di fronte, di lato e di spalle. Durante azioni, attrezzi, zattera e scene il gioco usa ancora il vecchio disegno. Per tornare al vecchio: localStorage sm_cap3 = 0.
+
 ## v160 — 0.11.15 «Capanna sbloccata»
 - Capanna (isola 2): l'area di scavo dell'editor ricalcolava la griglia di passaggio anche sul pavimento dell'interno (righe 6-8 non calpestabili, muri invisibili e uscita bloccata). Ora l'interno viene escluso e la griglia viene riapplicata a ogni entrata/uscita.
 
