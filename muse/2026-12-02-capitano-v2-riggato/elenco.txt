@@ -1,0 +1,11 @@
+capitano-v2-riggato.fbx.b64.1
+capitano-v2-riggato.fbx.b64.2
+capitano-v2-riggato.fbx.b64.3
+capitano-v2-walking-mani.fbx.b64.1
+capitano-v2-walking-mani.fbx.b64.2
+capitano-v2-walking-mani.fbx.b64.3
+capitano-v2-walking-mani.gif.b64
+capitano-posa-a-v2-mani-fronte.png.b64
+confronto-camminata-v1-v2.png.b64
+LEGGIMI.md
+elenco.txt
